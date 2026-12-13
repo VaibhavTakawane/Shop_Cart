@@ -8,6 +8,9 @@ __pycache__/
 db.sqlite3
 db.sqlite3-journal
 
+sqlite_export.json
+backend\sqlite_export.json
+
 # Django static files
 staticfiles/
 
